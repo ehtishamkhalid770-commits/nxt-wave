@@ -11,7 +11,7 @@ const company = [
 ] as const;
 
 export function Footer() {
-  const { email, phone, address, legalName } = site.contact;
+  const { email, phone, address } = site.contact;
   return (
     <footer className="border-t border-border bg-graphite">
       <div className="container-x py-16 lg:py-20">
@@ -78,9 +78,7 @@ export function Footer() {
         </div>
 
         <div className="mt-14 flex flex-col gap-4 border-t border-border pt-8 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
-          <p>
-            © {new Date().getFullYear()} {legalName ?? site.name}. All rights reserved.
-          </p>
+          <p>© 2026–2027 NXT Wave Group LLC. All rights reserved.</p>
           <ul className="flex gap-6">
             <li>
               <Link to="/privacy" className="hover:text-foreground">
