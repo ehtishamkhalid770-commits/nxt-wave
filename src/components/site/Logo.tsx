@@ -33,8 +33,8 @@ export function Logo({ className, compact = false }: { className?: string; compa
       <LogoMark />
       {!compact && (
         <span className="font-display text-[1.05rem] leading-none tracking-tight text-foreground">
-          <span className="font-bold">nxt</span>
-          <span className="font-medium text-foreground/80"> wave group</span>
+          <span className="font-bold">Nxt</span>
+          <span className="font-medium text-foreground/80"> Wave Group</span>
         </span>
       )}
       <span className="sr-only">{compact ? site.name : ""}</span>

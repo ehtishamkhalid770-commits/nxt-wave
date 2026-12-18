@@ -50,7 +50,7 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: pageMeta({
-      title: "nxt wave group | Technology. Talent. Transformation.",
+      title: "Nxt Wave Group | Technology. Talent. Transformation.",
       description:
         "AI-powered automation, global remote talent and performance-driven digital solutions for ambitious businesses in the USA, Canada, UK and Europe.",
     }),
@@ -262,14 +262,14 @@ function Index() {
               working.
             </p>
             <p>
-              nxt wave group brings together technology, people and digital strategy to help organizations adapt,
+              Nxt Wave Group brings together technology, people and digital strategy to help organizations adapt,
               innovate and grow.
             </p>
             <p className="text-foreground">
               We don't just deliver services. We help businesses build the capabilities they need for what comes next.
             </p>
             <Link to="/about" className="inline-flex items-center gap-2 font-display text-sm font-semibold tracking-[0.12em] text-electric uppercase hover:text-foreground">
-              About nxt wave group <ArrowRight className="size-4" aria-hidden="true" />
+              About Nxt Wave Group <ArrowRight className="size-4" aria-hidden="true" />
             </Link>
           </Reveal>
         </div>
@@ -375,7 +375,7 @@ function Index() {
                 operations.
               </p>
               <p>
-                nxt wave group helps businesses in the USA, Canada, UK and Europe extend their capabilities through
+                Nxt Wave Group helps businesses in the USA, Canada, UK and Europe extend their capabilities through
                 global remote talent.
               </p>
               <div className="flex flex-wrap gap-3 pt-3">
@@ -597,10 +597,10 @@ function Index() {
         </div>
       </section>
 
-      {/* 10. Why nxt wave group */}
+      {/* 10. Why Nxt Wave Group */}
       <section className="section-y">
         <div className="container-x">
-          <SectionHeading eyebrow="Why nxt wave group" title="A BETTER WAY TO MOVE BUSINESS FORWARD." />
+          <SectionHeading eyebrow="Why Nxt Wave Group" title="A BETTER WAY TO MOVE BUSINESS FORWARD." />
           <div className="mt-14 grid gap-px overflow-hidden rounded-3xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
             {why.map(([title, body], i) => (
               <Reveal key={title} delay={(i % 3) * 0.05} className="group bg-background p-8 transition-colors hover:bg-card lg:p-10">

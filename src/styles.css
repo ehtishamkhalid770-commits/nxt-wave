@@ -82,7 +82,7 @@
   --font-display: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
 }
 
-/* nxt wave group palette: midnight navy, graphite, deep blue, electric blue, cyan, silver, white. */
+/* Nxt Wave Group palette: midnight navy, graphite, deep blue, electric blue, cyan, silver, white. */
 :root {
   color-scheme: dark;
   --radius: 0.875rem;

@@ -7,15 +7,22 @@ const failure: SubmitResult = {
   message: "We couldn't send your enquiry just now. Please try again in a moment.",
 };
 
+// In-memory fallback store used when Supabase env vars are not configured.
+const mockContactEnquiries: Array<Record<string, unknown>> = [];
+const mockRemoteEnquiries: Array<Record<string, unknown>> = [];
+
 const orDash = (v: string | null | undefined) => (v && v.length > 0 ? v : "-");
+
+function hasSupabaseServerConfig(): boolean {
+  return Boolean(process.env["SUPABASE_URL"] && process.env["SUPABASE_SERVICE_ROLE_KEY"]);
+}
 
 export const submitContactEnquiry = createServerFn({ method: "POST" })
   .inputValidator((d) => contactSchema.parse(d))
   .handler(async ({ data }): Promise<SubmitResult> => {
     const id = crypto.randomUUID();
     const spam = looksAutomated(data);
-    const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
-    const { error } = await supabaseAdmin.from("contact_enquiries").insert({
+    const record = {
       id,
       full_name: data.fullName,
       business_email: data.businessEmail,
@@ -27,12 +34,27 @@ export const submitContactEnquiry = createServerFn({ method: "POST" })
       project_details: data.projectDetails,
       source_page: data.sourcePage || null,
       flagged_as_spam: spam,
-    });
-    if (error) {
-      console.error("contact enquiry insert failed", error.message);
-      return failure;
+    };
+
+    if (hasSupabaseServerConfig()) {
+      const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
+      const { error } = await supabaseAdmin.from("contact_enquiries").insert(record);
+      if (error) {
+        console.error("contact enquiry insert failed", error.message);
+        return failure;
+      }
+    } else {
+      console.warn("[AI Studio] Supabase not configured — storing contact enquiry in memory");
+      mockContactEnquiries.push(record);
     }
+
     if (spam) return { ok: true }; // stored and flagged, not emailed
+
+    const apiKey = process.env["LOVABLE_API_KEY"];
+    if (!apiKey) {
+      console.warn("[AI Studio] LOVABLE_API_KEY not configured — skipping owner email notification");
+      return { ok: true };
+    }
 
     const result = await notifyOwner(
       {
@@ -51,7 +73,7 @@ export const submitContactEnquiry = createServerFn({ method: "POST" })
         ].join("\n"),
         replyTo: data.businessEmail,
       },
-      { apiKey: process.env["LOVABLE_API_KEY"], idempotencyKey: `contact-${id}` },
+      { apiKey, idempotencyKey: `contact-${id}` },
     );
     console.log("owner notification", JSON.stringify(result));
     return { ok: true };
@@ -62,8 +84,7 @@ export const submitRemoteEnquiry = createServerFn({ method: "POST" })
   .handler(async ({ data }): Promise<SubmitResult> => {
     const id = crypto.randomUUID();
     const spam = looksAutomated(data);
-    const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
-    const { error } = await supabaseAdmin.from("remote_resource_enquiries").insert({
+    const record = {
       id,
       full_name: data.fullName,
       business_email: data.businessEmail,
@@ -78,12 +99,27 @@ export const submitRemoteEnquiry = createServerFn({ method: "POST" })
       additional_requirements: data.additionalRequirements || null,
       source_page: data.sourcePage || null,
       flagged_as_spam: spam,
-    });
-    if (error) {
-      console.error("remote enquiry insert failed", error.message);
-      return failure;
+    };
+
+    if (hasSupabaseServerConfig()) {
+      const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
+      const { error } = await supabaseAdmin.from("remote_resource_enquiries").insert(record);
+      if (error) {
+        console.error("remote enquiry insert failed", error.message);
+        return failure;
+      }
+    } else {
+      console.warn("[AI Studio] Supabase not configured — storing remote enquiry in memory");
+      mockRemoteEnquiries.push(record);
     }
+
     if (spam) return { ok: true };
+
+    const apiKey = process.env["LOVABLE_API_KEY"];
+    if (!apiKey) {
+      console.warn("[AI Studio] LOVABLE_API_KEY not configured — skipping owner email notification");
+      return { ok: true };
+    }
 
     const result = await notifyOwner(
       {
@@ -105,7 +141,7 @@ export const submitRemoteEnquiry = createServerFn({ method: "POST" })
         ].join("\n"),
         replyTo: data.businessEmail,
       },
-      { apiKey: process.env["LOVABLE_API_KEY"], idempotencyKey: `remote-${id}` },
+      { apiKey, idempotencyKey: `remote-${id}` },
     );
     console.log("owner notification", JSON.stringify(result));
     return { ok: true };

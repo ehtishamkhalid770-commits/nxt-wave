@@ -20,7 +20,7 @@ export const Route = createFileRoute("/contact")({
     meta: pageMeta({
       title: "Contact Us: Let's Talk About What's Next",
       description:
-        "Start a conversation with nxt wave group about AI automation, remote resources, software development or digital growth.",
+        "Start a conversation with Nxt Wave Group about AI automation, remote resources, software development or digital growth.",
     }),
   }),
   component: ContactPage,

@@ -13,12 +13,12 @@ export const Route = createFileRoute("/services/")({
     meta: pageMeta({
       title: "Our Services: Technology, Remote Talent & Digital Growth",
       description:
-        "Explore nxt wave group services: AI automation, dedicated remote resources, digital solutions and digital growth across SEO, AEO, GEO and performance marketing.",
+        "Explore Nxt Wave Group services: AI automation, dedicated remote resources, digital solutions and digital growth across SEO, AEO, GEO and performance marketing.",
     }),
     scripts: [
       jsonLd({
         "@type": "ItemList",
-        name: "nxt wave group services",
+        name: "Nxt Wave Group services",
         itemListElement: services.map((s, i) => ({
           "@type": "ListItem",
           position: i + 1,

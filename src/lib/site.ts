@@ -4,11 +4,11 @@
  * Never fill these with invented information.
  */
 export const site = {
-  name: "nxt wave group",
+  name: "Nxt Wave Group",
   tagline: "Technology. Talent. Transformation.",
   positioning: "A global technology, AI and digital growth partner.",
   description:
-    "nxt wave group brings together intelligent technology, global remote talent and digital growth for businesses in the United States, Canada, the United Kingdom and Europe.",
+    "Nxt Wave Group brings together intelligent technology, global remote talent and digital growth for businesses in the United States, Canada, the United Kingdom and Europe.",
   markets: ["United States", "Canada", "United Kingdom", "Europe"],
   contact: {
     email: null as string | null,

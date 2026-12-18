@@ -11,9 +11,9 @@ export const Route = createFileRoute("/about")({
     meta: pageMeta({
       title: "About Us: We Build for What's Next",
       description:
-        "The mission, vision and values of nxt wave group, a global technology, AI and digital growth partner for businesses in the USA, Canada, UK and Europe.",
+        "The mission, vision and values of Nxt Wave Group, a global technology, AI and digital growth partner for businesses in the USA, Canada, UK and Europe.",
     }),
-    scripts: [jsonLd({ "@type": "AboutPage", name: "About nxt wave group", about: organizationRef })],
+    scripts: [jsonLd({ "@type": "AboutPage", name: "About Nxt Wave Group", about: organizationRef })],
   }),
   component: AboutPage,
 });
@@ -37,9 +37,9 @@ function AboutPage() {
   return (
     <>
       <PageHero
-        eyebrow="About nxt wave group"
+        eyebrow="About Nxt Wave Group"
         title="WE BUILD FOR WHAT'S NEXT."
-        lead="nxt wave group helps businesses navigate the next era of digital transformation by combining intelligent technology, global talent and digital growth strategies."
+        lead="Nxt Wave Group helps businesses navigate the next era of digital transformation by combining intelligent technology, global talent and digital growth strategies."
         crumbs={[{ label: "Home", to: "/" }, { label: "About" }]}
       >
         <Link to="/contact" className={cta({ size: "lg" })}>

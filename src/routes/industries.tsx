@@ -11,7 +11,7 @@ export const Route = createFileRoute("/industries")({
     meta: pageMeta({
       title: "Industries We Serve",
       description:
-        "How nxt wave group applies AI automation, remote talent and digital growth for SaaS, e-commerce, healthcare, professional services, real estate, education and more.",
+        "How Nxt Wave Group applies AI automation, remote talent and digital growth for SaaS, e-commerce, healthcare, professional services, real estate, education and more.",
     }),
   }),
   component: IndustriesPage,

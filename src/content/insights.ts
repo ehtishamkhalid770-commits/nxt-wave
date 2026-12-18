@@ -26,7 +26,7 @@ export type Article = {
   body: { heading?: string; paragraphs: string[]; list?: string[] }[];
 };
 
-const author = "nxt wave group editorial team";
+const author = "Nxt Wave Group editorial team";
 
 export const articles: Article[] = [
   {
