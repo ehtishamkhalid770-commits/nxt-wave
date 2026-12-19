@@ -13,7 +13,7 @@ export const site = {
   contact: {
     email: null as string | null,
     phone: "+1 (713) 931-2038" as string | null,
-    address: null as string | null,
+    address: "Falvey Lake Ln, The Woodlands, TX 77385" as string | null,
     legalName: null as string | null,
   },
   social: [] as { label: string; href: string }[],
