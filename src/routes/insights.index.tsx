@@ -19,7 +19,7 @@ export const Route = createFileRoute("/insights/")({
     meta: pageMeta({
       title: "Insights: AI, Remote Work, Search & Growth",
       description:
-        "The Nxt Wave Group knowledge center: practical articles on AI automation, digital transformation, remote workforce, SEO, AEO, GEO and performance marketing.",
+        "The NXT Wave Group knowledge center: practical articles on AI automation, digital transformation, remote workforce, SEO, AEO, GEO and performance marketing.",
     }),
   }),
   component: InsightsPage,

@@ -6,18 +6,18 @@ export const Route = createFileRoute("/privacy")({
   head: () => ({
     meta: pageMeta({
       title: "Privacy Policy",
-      description: "How Nxt Wave Group collects, uses and protects information submitted through this website.",
+      description: "How NXT Wave Group collects, uses and protects information submitted through this website.",
     }),
   }),
   component: () => (
     <LegalPage
       title="Privacy Policy"
-      intro="This policy explains what information Nxt Wave Group collects through this website and how it is used."
+      intro="This policy explains what information NXT Wave Group collects through this website and how it is used."
       sections={[
         {
           heading: "Who we are",
           paragraphs: [
-            "This website is operated by Nxt Wave Group. Registered company details: [legal entity name, registration number and registered address to be added].",
+            "This website is operated by NXT Wave Group. Registered company details: [legal entity name, registration number and registered address to be added].",
           ],
         },
         {

@@ -17,7 +17,7 @@ export function Footer() {
       <div className="container-x py-16 lg:py-20">
         <div className="grid gap-12 lg:grid-cols-[1.3fr_2.4fr]">
           <div>
-            <Link to="/" aria-label="Nxt Wave Group home" className="inline-block rounded-md">
+            <Link to="/" aria-label="NXT Wave Group home" className="inline-block rounded-md">
               <Logo />
             </Link>
             <p className="mt-5 font-display text-lg font-medium">{site.tagline}</p>
@@ -33,7 +33,7 @@ export function Footer() {
                   </a>
                 )}
                 {phone && (
-                  <a className="block hover:text-foreground" href={`tel:${phone}`}>
+                  <a className="block hover:text-foreground" href={`tel:${phone.replace(/[^\d+]/g, "")}`}>
                     {phone}
                   </a>
                 )}

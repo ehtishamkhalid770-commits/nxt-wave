@@ -20,7 +20,7 @@ export const Route = createFileRoute("/contact")({
     meta: pageMeta({
       title: "Contact Us: Let's Talk About What's Next",
       description:
-        "Start a conversation with Nxt Wave Group about AI automation, remote resources, software development or digital growth.",
+        "Start a conversation with NXT Wave Group about AI automation, remote resources, software development or digital growth.",
     }),
   }),
   component: ContactPage,
@@ -83,7 +83,7 @@ function ContactPage() {
                     </a>
                   )}
                   {phone && (
-                    <a href={`tel:${phone}`} className="flex items-center gap-3 hover:text-cyan">
+                    <a href={`tel:${phone.replace(/[^\d+]/g, "")}`} className="flex items-center gap-3 hover:text-cyan">
                       <Phone className="size-4 text-cyan" aria-hidden="true" /> {phone}
                     </a>
                   )}

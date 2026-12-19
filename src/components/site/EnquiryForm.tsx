@@ -189,7 +189,7 @@ export function EnquiryForm({ kind, defaultService, className }: Props) {
         <CircleCheck className="size-10 text-success" aria-hidden="true" />
         <h3 className="display-3">Thank you. Your enquiry has been received.</h3>
         <p className="max-w-prose text-muted-foreground">
-          Your details have been recorded and passed to the Nxt Wave Group team, who will review your requirements.
+          Your details have been recorded and passed to the NXT Wave Group team, who will review your requirements.
         </p>
         <button type="button" onClick={reset} className={cta({ variant: "outline", size: "sm" })}>
           Send another enquiry

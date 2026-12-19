@@ -150,7 +150,7 @@ export const services: Service[] = [
     summary: "Dedicated remote professionals who integrate into your operations and extend what your team can do.",
     value: {
       title: "TALENT WITHOUT BORDERS.",
-      body: "Nxt Wave Group helps businesses in the USA, Canada, UK and Europe extend their capabilities through global remote talent. Dedicated professionals integrate into your operations, work within your workflows and help you expand capacity without traditional geographical limitations.",
+      body: "NXT Wave Group helps businesses in the USA, Canada, UK and Europe extend their capabilities through global remote talent. Dedicated professionals integrate into your operations, work within your workflows and help you expand capacity without traditional geographical limitations.",
       points: [
         "Professionals dedicated to your business.",
         "Roles across technology, marketing, creative and operations.",
@@ -247,7 +247,7 @@ export const services: Service[] = [
         a: "A dedicated remote resource is a professional who works remotely as part of your team, focused on your business and integrated into your workflows, tools and ways of working.",
       },
       {
-        q: "Which roles can Nxt Wave Group provide?",
+        q: "Which roles can NXT Wave Group provide?",
         a: "We support roles across four areas: technology (such as developers, QA engineers and UI/UX designers), digital marketing (such as SEO, PPC and content specialists), creative (such as graphic designers and video editors) and business operations (such as virtual assistants, customer support and sales development representatives).",
       },
       {
@@ -285,7 +285,7 @@ export const services: Service[] = [
       "Websites, applications and custom software, designed and built by a technology partner focused on what your business needs next.",
     metaTitle: "Web, Mobile & Custom Software Development",
     metaDescription:
-      "Website design and development, e-commerce, web and mobile applications, custom software, UI/UX design and API integrations from Nxt Wave Group.",
+      "Website design and development, e-commerce, web and mobile applications, custom software, UI/UX design and API integrations from NXT Wave Group.",
     summary: "Websites, web and mobile applications, custom software and integrations, from idea to launch.",
     value: {
       title: "DIGITAL PRODUCTS BUILT AROUND YOUR BUSINESS.",
@@ -346,7 +346,7 @@ export const services: Service[] = [
     ],
     faqs: [
       {
-        q: "What kinds of digital products does Nxt Wave Group build?",
+        q: "What kinds of digital products does NXT Wave Group build?",
         a: "We design and build websites, e-commerce stores, web applications, mobile applications and custom software, and we connect them to other systems through API integrations.",
       },
       {

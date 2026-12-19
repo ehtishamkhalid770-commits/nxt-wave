@@ -134,6 +134,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
             "Performance marketing",
           ],
           ...(site.contact.email ? { email: site.contact.email } : {}),
+          ...(site.contact.phone ? { telephone: site.contact.phone } : {}),
         }),
       ],
     };

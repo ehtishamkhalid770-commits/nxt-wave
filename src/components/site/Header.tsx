@@ -73,7 +73,7 @@ export function Header() {
       </a>
       <div ref={megaRef}>
         <div className="container-x flex h-18 items-center justify-between gap-6 py-4">
-          <Link to="/" aria-label="Nxt Wave Group home" className="shrink-0 rounded-md">
+          <Link to="/" aria-label="NXT Wave Group home" className="shrink-0 rounded-md">
             <Logo />
           </Link>
 

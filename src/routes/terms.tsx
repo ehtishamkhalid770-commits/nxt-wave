@@ -6,18 +6,18 @@ export const Route = createFileRoute("/terms")({
   head: () => ({
     meta: pageMeta({
       title: "Terms & Conditions",
-      description: "The terms that apply to use of the Nxt Wave Group website.",
+      description: "The terms that apply to use of the NXT Wave Group website.",
     }),
   }),
   component: () => (
     <LegalPage
       title="Terms & Conditions"
-      intro="These terms apply to your use of the Nxt Wave Group website."
+      intro="These terms apply to your use of the NXT Wave Group website."
       sections={[
         {
           heading: "About these terms",
           paragraphs: [
-            "This website is operated by Nxt Wave Group. Registered company details: [legal entity name, registration number and registered address to be added]. By using the website you agree to these terms.",
+            "This website is operated by NXT Wave Group. Registered company details: [legal entity name, registration number and registered address to be added]. By using the website you agree to these terms.",
           ],
         },
         {
@@ -29,7 +29,7 @@ export const Route = createFileRoute("/terms")({
         {
           heading: "Services",
           paragraphs: [
-            "Any services we provide are governed by a separate written agreement between Nxt Wave Group and the client. Nothing on this website guarantees a particular outcome.",
+            "Any services we provide are governed by a separate written agreement between NXT Wave Group and the client. Nothing on this website guarantees a particular outcome.",
           ],
         },
         {
@@ -41,7 +41,7 @@ export const Route = createFileRoute("/terms")({
         {
           heading: "Intellectual property",
           paragraphs: [
-            "The Nxt Wave Group name, logo, text and visual design on this website belong to Nxt Wave Group unless stated otherwise and may not be reused without permission.",
+            "The NXT Wave Group name, logo, text and visual design on this website belong to NXT Wave Group unless stated otherwise and may not be reused without permission.",
           ],
         },
         {
